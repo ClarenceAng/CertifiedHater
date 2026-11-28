@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfac2538426a0df43927255f1afd2de4, type: 3}
+  m_Name: Game_20
+  m_EditorClassIdentifier: Assembly-CSharp::CertifiedHater.AnimeGameData
+  title: 'Detective Chibi: Case of the Missing Plot'
+  genre: Mystery
+  studio: Tiny Head Studio
+  description: 'Solve the most baffling mystery of all: where did the plot go? Spoiler: the writers took it.'
+  communityRating: 7.33
+  communityMembers: 69420
+  cover: {fileID: 21300000, guid: e35733c57906a14409d607f2a7ab55fe, type: 3}
+  accentColor: {r: 1, g: 0.62352943, b: 0.36078432, a: 1}
+  requiredProgress: 120
+  signatureRoasts:
+  - The real mystery in {title} is why I bought it.
+  - '{title} has a twist ending and the twist is that it''s bad.'
+  - I solved {title} in five minutes. The murderer was the script.

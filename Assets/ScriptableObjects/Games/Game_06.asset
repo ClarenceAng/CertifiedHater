@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfac2538426a0df43927255f1afd2de4, type: 3}
+  m_Name: Game_06
+  m_EditorClassIdentifier: Assembly-CSharp::CertifiedHater.AnimeGameData
+  title: 'Senpai Simulator 2: Notice Me Harder'
+  genre: Dating Sim
+  studio: Blush Engine
+  description: The sequel nobody asked for. Senpai still does not notice you, but now in 4K with ray-traced cherry blossoms.
+  communityRating: 8.66
+  communityMembers: 233901
+  cover: {fileID: 21300000, guid: 029b30352f9a9bb4288536e198e3585f, type: 3}
+  accentColor: {r: 1, g: 0.43529412, b: 0.64705884, a: 1}
+  requiredProgress: 105
+  signatureRoasts:
+  - Senpai in {title} has the emotional range of a loading icon.
+  - '{title} is 30 hours of waiting to be noticed. Relatable, but not fun.'
+  - The best ending of {title} is closing the game.

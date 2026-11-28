@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82d4e2a1a3348aa48a5bd318304402f9, type: 3}
+  m_Name: ReviewPhrases
+  m_EditorClassIdentifier: Assembly-CSharp::CertifiedHater.ReviewPhraseSet
+  openers:
+  - Where do I even begin with {title}.
+  - I played {title} for 3 minutes and that was 3 minutes too many.
+  - Unpopular opinion, but {title} is a crime against gaming.
+  - As a certified expert (I watched a trailer), here are my thoughts on {title}.
+  - 1/10. Would not recommend {title} to my worst enemy.
+  phrases:
+  - This game is absolute garbage.
+  - The developers clearly have no idea what they are doing.
+  - The combat is painfully mid.
+  - The story is mid, the music is mid, and everything about this game is mid.
+  - I would rather stare at a wall than play this again.
+  - The fanbase is somehow worse than the game.
+  - The graphics are terrible.
+  - The story is somehow worse.
+  - I have never experienced such a catastrophic waste of time.
+  - This deserves a negative score.
+  - '{studio} should be legally required to apologize.'
+  - The main character has the personality of a cardboard box.
+  - My cat walked across the keyboard and wrote a better plot.
+  - The UI looks like it was designed in a dream I had during a fever.
+  - Ten hours in and the tutorial is still explaining how to walk.
+  - Every character is just a hair colour with a catchphrase.
+  - I uninstalled it twice just to be sure.
+  - The voice acting is just one guy doing every voice.
+  heatedPhrases:
+  - AND ANOTHER THING.
+  - I am literally shaking right now.
+  - Anyone who likes this game needs to touch grass immediately.
+  - This is the worst game ever created and I have played them all.
+  - Ratio + L + you fell off + skill issue.
+  - I demand a refund for the time I spent reading the title.
+  - Do NOT reply to this review, I will not be reading it.
+  charactersPerKeypress: 4

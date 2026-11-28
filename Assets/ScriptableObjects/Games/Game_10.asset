@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfac2538426a0df43927255f1afd2de4, type: 3}
+  m_Name: Game_10
+  m_EditorClassIdentifier: Assembly-CSharp::CertifiedHater.AnimeGameData
+  title: 'Beach Episode: The Game'
+  genre: Sports
+  studio: Fanservice Factory
+  description: A full-price volleyball game that is somehow also 70% cutscenes of characters arriving at the beach.
+  communityRating: 6.9
+  communityMembers: 77777
+  cover: {fileID: 21300000, guid: 8fa6b48ca20724a449579742c8b2c71a, type: 3}
+  accentColor: {r: 0.23921569, g: 1, b: 0.8156863, a: 1}
+  requiredProgress: 100
+  signatureRoasts:
+  - '{title} is a volleyball game where the ball is optional.'
+  - The physics engine of {title} was clearly tested on everything except the ball.
+  - I have been to the beach in real life and {title} is still worse.

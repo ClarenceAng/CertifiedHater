@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfac2538426a0df43927255f1afd2de4, type: 3}
+  m_Name: Game_01
+  m_EditorClassIdentifier: Assembly-CSharp::CertifiedHater.AnimeGameData
+  title: 'Anime RPG: Eternal Waifu'
+  genre: JRPG
+  studio: Studio Moekami
+  description: A 140-hour epic where you save the world by remembering every party member's birthday. Critics call it 'a masterpiece of emotional damage'.
+  communityRating: 9.12
+  communityMembers: 482113
+  cover: {fileID: 21300000, guid: 5da3868e8bd887b489b2a299d241119d, type: 3}
+  accentColor: {r: 1, g: 0.36078432, b: 0.5411765, a: 1}
+  requiredProgress: 100
+  signatureRoasts:
+  - '{title} has a 40 hour tutorial and the waifu is in it for six minutes.'
+  - The 'eternal' in {title} refers to the loading screens.
+  - I married the main heroine and she still calls me 'Traveler'.

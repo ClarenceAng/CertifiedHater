@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfac2538426a0df43927255f1afd2de4, type: 3}
+  m_Name: Game_14
+  m_EditorClassIdentifier: Assembly-CSharp::CertifiedHater.AnimeGameData
+  title: 'Filler Arc: The Game'
+  genre: Adventure
+  studio: Padding Studio
+  description: 'Eighty hours of side quests with no consequences, beloved by absolutely nobody. Canon status: unclear.'
+  communityRating: 5.4
+  communityMembers: 33001
+  cover: {fileID: 21300000, guid: 760d391e6c4b57d499405bdcf6a31def, type: 3}
+  accentColor: {r: 0.627451, g: 0.6509804, b: 0.72156864, a: 1}
+  requiredProgress: 105
+  signatureRoasts:
+  - '{title} is the only game that is filler from start to finish.'
+  - Nothing happens in {title} and it takes forever to happen.
+  - I skipped {title} and lost nothing. Wait, I didn't skip it. Tragic.

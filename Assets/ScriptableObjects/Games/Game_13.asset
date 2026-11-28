@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfac2538426a0df43927255f1afd2de4, type: 3}
+  m_Name: Game_13
+  m_EditorClassIdentifier: Assembly-CSharp::CertifiedHater.AnimeGameData
+  title: Tsundere Tactics
+  genre: Strategy
+  studio: Baka Games
+  description: Turn-based strategy where your units refuse orders and then do them anyway while insisting it wasn't for you.
+  communityRating: 8.02
+  communityMembers: 143222
+  cover: {fileID: 21300000, guid: c84ed0793b82ae34187b7199eb32754a, type: 3}
+  accentColor: {r: 1, g: 0.47843137, b: 0.47843137, a: 1}
+  requiredProgress: 120
+  signatureRoasts:
+  - My units in {title} said 'it's not like I wanted to attack' and then didn't.
+  - '{title} is just the word ''baka'' with a strategy layer.'
+  - The tutorial of {title} insulted me and I respect nothing else about it.
