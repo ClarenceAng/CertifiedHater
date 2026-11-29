@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ee3c584ee4fead43bba1bc29d2f30ea, type: 3}
+  m_Name: Distraction_EmptyBin
+  m_EditorClassIdentifier: Assembly-CSharp::CertifiedHater.EmptyBinDistraction
+  eventName: Empty Trash Bin
+  taskLabel: Empty the bin into the BIG BIN
+  notificationTitle: BIN IS FULL
+  notificationBody: The trash bin is overflowing. Take it out before Mom sees it.
+  deadlineSeconds: 60
+  weight: 0
+  momYellsOnFail: 0
+  momLines: []
+  momScorePenalty: -15
+  momLectureMinutes: 20

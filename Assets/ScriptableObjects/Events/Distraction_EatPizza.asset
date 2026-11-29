@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52e2d9fd25d68084cbc59106c68ca6ee, type: 3}
+  m_Name: Distraction_EatPizza
+  m_EditorClassIdentifier: Assembly-CSharp::CertifiedHater.SpawnItemDistraction
+  eventName: Eat Pizza
+  taskLabel: Eat the pizza
+  notificationTitle: PIZZA TIME
+  notificationBody: Mom left pizza on your desk. Eat it before it gets cold (and before she sees the room).
+  deadlineSeconds: 45
+  weight: 0.9
+  momYellsOnFail: 0
+  momLines: []
+  momScorePenalty: -15
+  momLectureMinutes: 20
+  itemPrefabs:
+  - {fileID: 3905020916650500115, guid: b1e27d6ce4b9cb74689c0de1841ce7db, type: 3}
+  spawnArea: 0
+  scalesWithSlobbiness: 0
+  extraSecondsPerPiece: 4
