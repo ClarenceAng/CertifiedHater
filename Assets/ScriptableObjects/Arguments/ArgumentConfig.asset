@@ -1,0 +1,494 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdbe3efdf8b022d4796047a4b25ea310, type: 3}
+  m_Name: ArgumentConfig
+  m_EditorClassIdentifier: Assembly-CSharp::CertifiedHater.ArgumentConfig
+  argumentChance: 0.2
+  harmlessNotifications:
+  - '{user} liked your review of {game}.'
+  - '{user} replied to your review: "based"'
+  - '{user} replied: "finally someone said it"'
+  - '{user} started following you. Weird.'
+  - '{user} reported your review for being too accurate.'
+  - '{user} replied: "this review is a hate crime against {game} and I love it"'
+  - '{user} sent you a friend request. Declined automatically.'
+  - '{user} replied: "who hurt you"'
+  - '{user} awarded your review the ''Spicy Take'' badge.'
+  - Your review of {game} is trending in the Hot Takes section.
+  - '{user} replied: "bro wrote a whole essay lmao"'
+  - '{user} quoted your review in their signature.'
+  - '{user} replied: "this is the most accurate thing ever written about {game}"'
+  - '{user} replied: "the devs are in shambles"'
+  - '{user} upvoted your review. Then downvoted it. Then upvoted it again.'
+  - '{user} translated your review into 4 languages.'
+  - '{user} replied: "I came here to defend {game} but... yeah"'
+  - Your review of {game} got the 'Most Hated' badge. Congratulations?
+  - '{user} replied: "saving this for when my friends ask if they should buy {game}"'
+  - '{user} replied: "your reviews are my comfort content"'
+  randomUsernames:
+  - NarutoRunner420
+  - Senpai_Noticer
+  - AnimeEnjoyer2009
+  - MoeMoeKyun
+  - SaltySSR
+  - DubOnlyDave
+  - SubOnlySally
+  - OtakuOverlord
+  - FillerHater
+  - LightNovelLarry
+  - IsekaiTruck
+  - WeebWarlock
+  - CatgirlConnoisseur
+  - MechaMaster
+  - BakaBlade
+  - HotTakeHiro
+  - GachaGoblin
+  - ReplyGuy77
+  reputationBaseline: 50
+  reputationPerDoubling: 100
+  minForumActivity: 0.75
+  maxForumActivity: 2.5
+  scenarios:
+  - {fileID: 11400000, guid: 8b6d0f7466f776048b7d0826685954ee, type: 2}
+  - {fileID: 11400000, guid: a07ac7af287c3374fad4ddedd87d8679, type: 2}
+  - {fileID: 11400000, guid: 5a36756e4338d8140a4d26eb79958419, type: 2}
+  - {fileID: 11400000, guid: e1fd5f1de19f37b45a61b5ee686844f9, type: 2}
+  - {fileID: 11400000, guid: e874200b4c8501740a49d3414701bbd7, type: 2}
+  - {fileID: 11400000, guid: 236efbca3c88a8d4da018da0a17e32fc, type: 2}
+  responses:
+  - text: Your taste is a war crime.
+    style: 0
+    power: 32
+    escalation: 1
+    reputationDelta: 1
+    timeCostMinutes: 6
+    banRisk: 0.08
+  - text: Imagine being this wrong in public, you absolute moron.
+    style: 0
+    power: 38
+    escalation: 2
+    reputationDelta: -2
+    timeCostMinutes: 5
+    banRisk: 0.15
+  - text: That's the dumbest take I've read today, and I read my own reviews.
+    style: 0
+    power: 34
+    escalation: 1
+    reputationDelta: 0
+    timeCostMinutes: 5
+    banRisk: 0.1
+  - text: Log off. Nobody asked, nobody cares, nobody is reading.
+    style: 0
+    power: 30
+    escalation: 1
+    reputationDelta: -1
+    timeCostMinutes: 4
+    banRisk: 0.1
+  - text: You type like an idiot with a grudge against punctuation.
+    style: 0
+    power: 36
+    escalation: 2
+    reputationDelta: -2
+    timeCostMinutes: 5
+    banRisk: 0.15
+  - text: Delete your account. Then delete the backup.
+    style: 0
+    power: 35
+    escalation: 2
+    reputationDelta: -2
+    timeCostMinutes: 4
+    banRisk: 0.18
+  - text: Say that again and I'm quoting it in every review I ever write.
+    style: 0
+    power: 28
+    escalation: 1
+    reputationDelta: 1
+    timeCostMinutes: 6
+    banRisk: 0.08
+  - text: Ratio. Cope. Seethe. Uninstall. In that order.
+    style: 0
+    power: 26
+    escalation: 1
+    reputationDelta: 0
+    timeCostMinutes: 3
+    banRisk: 0.1
+  - text: Touch grass.
+    style: 1
+    power: 24
+    escalation: 1
+    reputationDelta: 1
+    timeCostMinutes: 3
+    banRisk: 0.04
+  - text: Your profile picture explains everything.
+    style: 1
+    power: 30
+    escalation: 1
+    reputationDelta: 1
+    timeCostMinutes: 5
+    banRisk: 0.06
+  - text: I'm not reading all that. Happy for you though. Or sorry that happened.
+    style: 1
+    power: 28
+    escalation: 0
+    reputationDelta: 2
+    timeCostMinutes: 4
+    banRisk: 0.02
+  - text: Imagine defending a game this hard. Does it pay you rent?
+    style: 1
+    power: 27
+    escalation: 1
+    reputationDelta: 1
+    timeCostMinutes: 5
+    banRisk: 0.05
+  - text: Least deranged fan of this game.
+    style: 1
+    power: 25
+    escalation: 1
+    reputationDelta: 1
+    timeCostMinutes: 3
+    banRisk: 0.05
+  - text: Wow. Bold of you to have opinions with that username.
+    style: 1
+    power: 26
+    escalation: 0
+    reputationDelta: 1
+    timeCostMinutes: 4
+    banRisk: 0.03
+  - text: Did the gacha pull your last brain cell too?
+    style: 1
+    power: 30
+    escalation: 1
+    reputationDelta: 0
+    timeCostMinutes: 4
+    banRisk: 0.06
+  - text: Sure, buddy. Tell it to the 2/10 I just gave it.
+    style: 1
+    power: 24
+    escalation: 0
+    reputationDelta: 1
+    timeCostMinutes: 3
+    banRisk: 0.03
+  - text: cope
+    style: 1
+    power: 14
+    escalation: 0
+    reputationDelta: 0
+    timeCostMinutes: 2
+    banRisk: 0.02
+  - text: Source? Oh wait, you don't have one. Shocking.
+    style: 2
+    power: 30
+    escalation: 0
+    reputationDelta: 2
+    timeCostMinutes: 8
+    banRisk: 0.02
+  - text: I would explain my opinion, but you'd need a tutorial for it.
+    style: 2
+    power: 32
+    escalation: 0
+    reputationDelta: 2
+    timeCostMinutes: 9
+    banRisk: 0.03
+  - text: I've played it more than you. Unfortunately.
+    style: 2
+    power: 24
+    escalation: 0
+    reputationDelta: 1
+    timeCostMinutes: 7
+    banRisk: 0
+  - text: 'Let me guess: your favourite character is the one with the sad backstory.'
+    style: 2
+    power: 31
+    escalation: 0
+    reputationDelta: 2
+    timeCostMinutes: 8
+    banRisk: 0.02
+  - text: The frame rate dips below 20 in the first town. That's not an opinion, that's a stopwatch.
+    style: 2
+    power: 34
+    escalation: 0
+    reputationDelta: 2
+    timeCostMinutes: 10
+    banRisk: 0
+  - text: Patch 1.0.3's notes literally admit the combat was broken. Read them.
+    style: 2
+    power: 33
+    escalation: 0
+    reputationDelta: 2
+    timeCostMinutes: 10
+    banRisk: 0
+  - text: 'Counterpoint: the main story is 4 hours and the battle pass is 400.'
+    style: 2
+    power: 30
+    escalation: 0
+    reputationDelta: 2
+    timeCostMinutes: 8
+    banRisk: 0.02
+  - text: I cited three sources in my review. You cited your feelings.
+    style: 2
+    power: 29
+    escalation: 0
+    reputationDelta: 2
+    timeCostMinutes: 9
+    banRisk: 0.02
+  - text: Your opinion has the structural integrity of a wet napkin.
+    style: 0
+    power: 30
+    escalation: 1
+    reputationDelta: 0
+    timeCostMinutes: 4
+    banRisk: 0.08
+  - text: I've seen smarter takes in a loading screen tip.
+    style: 0
+    power: 31
+    escalation: 1
+    reputationDelta: 0
+    timeCostMinutes: 4
+    banRisk: 0.1
+  - text: Keep typing, clown. Every post makes my review look better.
+    style: 0
+    power: 33
+    escalation: 1
+    reputationDelta: -1
+    timeCostMinutes: 5
+    banRisk: 0.12
+  - text: You're not a fan, you're a hostage.
+    style: 0
+    power: 29
+    escalation: 1
+    reputationDelta: 1
+    timeCostMinutes: 4
+    banRisk: 0.08
+  - text: Read my review again. Slowly. Move your lips if it helps.
+    style: 0
+    power: 36
+    escalation: 2
+    reputationDelta: -2
+    timeCostMinutes: 5
+    banRisk: 0.15
+  - text: Your keyboard deserves a better owner.
+    style: 0
+    power: 28
+    escalation: 1
+    reputationDelta: 0
+    timeCostMinutes: 4
+    banRisk: 0.08
+  - text: Big words from someone whose best review is the word 'mid'.
+    style: 0
+    power: 30
+    escalation: 1
+    reputationDelta: 0
+    timeCostMinutes: 4
+    banRisk: 0.1
+  - text: I'd call you a clown, but clowns get paid.
+    style: 0
+    power: 37
+    escalation: 2
+    reputationDelta: -2
+    timeCostMinutes: 5
+    banRisk: 0.16
+  - text: Oh no. Anyway.
+    style: 1
+    power: 18
+    escalation: 0
+    reputationDelta: 1
+    timeCostMinutes: 2
+    banRisk: 0.02
+  - text: Thank you for your feedback. It has been filed under 'lol'.
+    style: 1
+    power: 27
+    escalation: 1
+    reputationDelta: 1
+    timeCostMinutes: 4
+    banRisk: 0.04
+  - text: Bold strategy, defending {game} with zero arguments. Let's see if it pays off.
+    style: 1
+    power: 28
+    escalation: 1
+    reputationDelta: 1
+    timeCostMinutes: 4
+    banRisk: 0.05
+  - text: I'm sure the developers will send you a thank-you card.
+    style: 1
+    power: 26
+    escalation: 0
+    reputationDelta: 1
+    timeCostMinutes: 4
+    banRisk: 0.03
+  - text: Wow, a whole paragraph. Did your mom help?
+    style: 1
+    power: 29
+    escalation: 1
+    reputationDelta: 0
+    timeCostMinutes: 4
+    banRisk: 0.06
+  - text: Can't wait for your 10/10 review of a microwave.
+    style: 1
+    power: 25
+    escalation: 0
+    reputationDelta: 1
+    timeCostMinutes: 3
+    banRisk: 0.03
+  - text: This is the most passion anyone has ever shown for {game}. Including its developers.
+    style: 1
+    power: 30
+    escalation: 1
+    reputationDelta: 1
+    timeCostMinutes: 5
+    banRisk: 0.05
+  - text: Sorry, I can't hear you over the sound of the refund button.
+    style: 1
+    power: 27
+    escalation: 1
+    reputationDelta: 1
+    timeCostMinutes: 4
+    banRisk: 0.05
+  - text: The final boss is the tutorial boss with a palette swap. I compared them frame by frame.
+    style: 2
+    power: 32
+    escalation: 0
+    reputationDelta: 2
+    timeCostMinutes: 9
+    banRisk: 0.01
+  - text: The average user score dropped 30 points after launch. That's not me, that's everyone.
+    style: 2
+    power: 31
+    escalation: 0
+    reputationDelta: 2
+    timeCostMinutes: 9
+    banRisk: 0.02
+  - text: Explain the 40-minute unskippable cutscene. I'll wait. I have time, I sat through it.
+    style: 2
+    power: 30
+    escalation: 0
+    reputationDelta: 2
+    timeCostMinutes: 9
+    banRisk: 0
+  - text: You're arguing with my score, not my points. Address the points.
+    style: 2
+    power: 28
+    escalation: 0
+    reputationDelta: 2
+    timeCostMinutes: 8
+    banRisk: 0
+  - text: In chapter 5 the subtitles call the main villain 'Villain_Name_02'. That shipped.
+    style: 2
+    power: 33
+    escalation: 0
+    reputationDelta: 2
+    timeCostMinutes: 10
+    banRisk: 0
+  - text: Your whole argument is 'it's good because I like it'. That's a feeling, not a review.
+    style: 2
+    power: 29
+    escalation: 0
+    reputationDelta: 2
+    timeCostMinutes: 8
+    banRisk: 0.01
+  - text: 'I timed it: 62% of the playtime is menus.'
+    style: 2
+    power: 31
+    escalation: 0
+    reputationDelta: 2
+    timeCostMinutes: 9
+    banRisk: 0
+  - text: Pick one flaw I listed and prove it wrong. Just one.
+    style: 2
+    power: 30
+    escalation: 0
+    reputationDelta: 2
+    timeCostMinutes: 8
+    banRisk: 0.02
+  - text: The 'open world' has two towns and a loading screen between them.
+    style: 2
+    power: 29
+    escalation: 0
+    reputationDelta: 2
+    timeCostMinutes: 8
+    banRisk: 0
+  optionsPerRound: 4
+  winThreshold: 150
+  loseThreshold: -100
+  randomSwing: 10
+  weakMultiplier: 1.7
+  resistMultiplier: -0.6
+  opponentPressure: {x: 10, y: 20}
+  doublePostChance: 0.35
+  crowdReactionChance: 0.6
+  maxEscalation: 5
+  crowdJoinLevel: 3
+  warningLevel: 4
+  banLevel: 5
+  baseBanChance: 0.1
+  banDurationSeconds: 60
+  replyTimeoutSeconds: 45
+  crowdLinesForPlayer:
+  - LMAOOO he's cooking you
+  - this thread is a crime scene and you're the victim
+  - the hater is right for once
+  - screenshotting this for the group chat
+  - bro got absolutely bodied
+  - W hater, L defender
+  - I came for the review, I stayed for the beatdown
+  - hater arc is peak fiction
+  - this is better than the game itself
+  - somebody pin this
+  crowdLinesForOpponent:
+  - the reviewer is getting cooked lol
+  - least unhinged review on this site
+  - hater fell off
+  - imagine posting this and getting destroyed
+  - this is the funniest thread i've seen all week
+  - L review, W reply
+  - reviewer is speedrunning an L
+  - ok the defender is kinda cooking
+  - 'unpopular opinion: the reviewer is losing'
+  - reading this thread on the bus and wheezing
+  reactionsLanded:
+  - OOOOF that one landed
+  - he's not recovering from that
+  - W reply
+  - screenshotted.
+  - they're typing really slowly now lol
+  - critical hit
+  - the silence is LOUD
+  - he's typing... and deleting... and typing...
+  - that's going in the hall of fame
+  - brutal
+  - no way they recover from this
+  - this thread just got good
+  - someone call an ambulance (for them)
+  reactionsBackfired:
+  - that did not land lol
+  - bro thought he cooked
+  - yikes. that made it worse
+  - the crowd is NOT with you on that one
+  - L reply
+  - that just made them stronger
+  - who taught you to argue
+  - bro really thought that was a banger
+  - the cringe is visible from space
+  - they're laughing at you now
+  - you just handed them the win
+  - nah that was rough
+  - secondhand embarrassment unlocked
+  profanity:
+  - damn
+  - crap
+  - bastard
+  - shit
+  - piss
+  - bitch
+  - fuck
+  - dick
+  - ass
+  - arse

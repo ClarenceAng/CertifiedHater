@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e762a6c9b013afd4f90092dc8d4bb16b, type: 3}
+  m_Name: Argument_Wholesome
+  m_EditorClassIdentifier: Assembly-CSharp::CertifiedHater.ArgumentScenario
+  opponentName: SunshineSenpai
+  avatarColor: {r: 1, g: 0.84705883, b: 0.41960785, a: 1}
+  weakTo: 2
+  resists: 0
+  openingLine: Hey! Everyone is entitled to their opinion, but {game} made me cry happy tears. Why so harsh? :)
+  insultLines:
+  - I'm trying to be nice but you're making it really hard, you troll.
+  - Not everything has to be negative, you grumpy goblin!
+  - I'm praying for your terrible taste <3
+  - Being mean just makes everyone like me more! :)
+  - You're a big meanie and I mean that with love <3
+  - Your review needs a hug. And so do you, you grump.
+  - Shouting won't work on me, I'm made of sunshine! :)
+  copeLines:
+  - oh no... the positivity is fading... :(
+  - i don't really do numbers and stuff... i go with my heart?
+  - you're mean but... you might have a point?
+  - that's a lot of facts for a game about friendship :(
+  - numbers are scary... please stop showing me numbers :(
+  - ok the benchmarks look bad but the CATS though
+  - i asked my friends and they say you might be right... :(
+  smugLines:
+  - Aww, the whole thread thinks you're being a meanie!
+  - Positivity always wins! :)
+  - Everyone is upvoting me, isn't that nice?
+  - Yelling at a nice person? Look at the replies, sweetie <3
+  - Wow, so much anger! Have you tried a deep breath? :)
+  - Everyone's sending me hearts and you angry faces! <3
+  - Yelling just makes me sparkle harder! *sparkle sparkle*
+  pushLines:
+  - The friendship arc was SO beautiful though!!
+  - I think the developers worked really hard and that's what matters :)
+  - Maybe you just need a nap and a snack?
+  - I made fan art! Want to see? It'll change your mind!
+  - Everyone deserves a second chance. Even you! And {game}!
+  - Every game has something special if you look with your heart!
+  - The tiny cat in level 2 alone deserves a 10/10!
+  - I played it with my grandma and she smiled!
+  - The developers put a heart-shaped cloud in the sky. On PURPOSE.
+  followUpLines:
+  - :)
+  - sending you a virtual hug!! <3
+  - (not in a weird way)
+  - '*sparkles*'
+  - drink some water okay?
+  - you're still my friend!
+  - <3 <3 <3
+  rematchLines:
+  - I'm not giving up on you! :) Let's talk again!
+  - Round two! (of friendship!)
+  - I made tea and I'm back! :)
+  - I baked cookies and came back! Round two! :)
+  - Friendship never gives up! :)
+  rageQuitLine: I'm going to take a break from the internet. Have a nice day anyway! :(
+  victoryLine: See? Kindness wins! Maybe go outside today :)

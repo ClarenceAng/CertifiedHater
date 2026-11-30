@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e762a6c9b013afd4f90092dc8d4bb16b, type: 3}
+  m_Name: Argument_GachaWhale
+  m_EditorClassIdentifier: Assembly-CSharp::CertifiedHater.ArgumentScenario
+  opponentName: GachaWhale_Sama
+  avatarColor: {r: 0.7647059, g: 0.54509807, b: 1, a: 1}
+  weakTo: 1
+  resists: 2
+  openingLine: I have spent $4,000 on {game}. Are you calling me stupid?
+  insultLines:
+  - Your opinion is free, which is exactly what it's worth.
+  - Your account is level 3. Mine is level 900. Sit down.
+  - Broke people should not be allowed to review games.
+  - I don't read walls of text. Too busy pulling.
+  - You probably skip the summon animation. Coward.
+  - Your entire account is worth less than my monthly pass.
+  - Write all the essays you want, I'm not scrolling.
+  copeLines:
+  - my wallet hurts and now my feelings do too.
+  - it's an investment. in... joy.
+  - i'm going to pull 200 more times out of spite.
+  - stop making fun of my spending, it's a HOBBY.
+  - you're laughing but my bank is also laughing. at me.
+  - stop quote-posting my spending.
+  - ok the jokes are funny but my waifu is still mine
+  smugLines:
+  - the forum mods are literally my friends lol.
+  - didn't read, too busy pulling SSRs.
+  - you're just jealous of my limited banner skins.
+  - tl;dr. try being rich instead of smart.
+  - your argument has a 0.6% drop rate
+  - i don't read, i pull.
+  - the mods gave me a gold badge for spending. what did you get?
+  pushLines:
+  - The new banner has a 0.6% rate and I got her in 300 pulls. Skill.
+  - Free players are the content. Never forget that.
+  - You can't hate a game you can't afford.
+  - My waifu has 14 outfits. How many does yours have?
+  - I'm not addicted. I can stop any time. After this banner.
+  - I have every limited character since launch. Every. Single. One.
+  - Whales keep the servers on. You're welcome.
+  - The pity system is generous if you have money.
+  - I named my credit card after my main.
+  followUpLines:
+  - brb pulling
+  - lol imagine typing that much
+  - '*spends $200 out of spite*'
+  - also this is my 3rd account
+  - brb, 10-pull
+  - lost the 50/50 again, unrelated
+  - my card got declined but i'm still right
+  rematchLines:
+  - I bought another 10-pull. I'm fully charged. Again.
+  - Spent $50 on gems just to keep arguing with you.
+  - New banner, new me. Round two.
+  - Topped up. Let's go.
+  - Pity reset. So did my patience. Round two.
+  rageQuitLine: fine. FINE. i'm going to go roll the gacha until i feel better.
+  victoryLine: and that's why my $4000 opinion beats your $0 one.

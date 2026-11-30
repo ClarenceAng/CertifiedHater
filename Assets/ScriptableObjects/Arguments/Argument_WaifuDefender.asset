@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e762a6c9b013afd4f90092dc8d4bb16b, type: 3}
+  m_Name: Argument_WaifuDefender
+  m_EditorClassIdentifier: Assembly-CSharp::CertifiedHater.ArgumentScenario
+  opponentName: WaifuDefender99
+  avatarColor: {r: 0.47843137, g: 0.72156864, b: 1, a: 1}
+  weakTo: 2
+  resists: 0
+  openingLine: You gave {game} a 2/10? Have you even played the game?
+  insultLines:
+  - Your brain is clearly running on 2 GB of RAM.
+  - Imagine having opinions this dumb and posting them publicly.
+  - I checked your profile. You review everything 1/10. Seek help.
+  - Yell at me all you want, it just proves you've got nothing.
+  - Your review reads like it was written by a toaster.
+  - Even your caps lock key is embarrassed for you.
+  - Call me names all day, she's still best girl.
+  copeLines:
+  - ok but... the soundtrack is good though?? right??
+  - those are just numbers, you can't measure FEELINGS.
+  - i'm not mad, i'm just typing fast.
+  - stop bringing facts into a waifu discussion.
+  - ok the frame rate is bad but she BLINKS so cute
+  - you can't just use a spreadsheet on my feelings
+  - fine, the patch notes are bad. the vibes aren't.
+  smugLines:
+  - lmao everyone in this thread agrees with me.
+  - keep coping, the replies are on my side.
+  - imagine being this wrong about {game}.
+  - all you've got is insults. that's how I know I'm winning.
+  - the louder you get the more you lose lol
+  - my body pillow and i are laughing at you right now
+  - angry typing detected. i win.
+  pushLines:
+  - She has a tragic backstory. TRAGIC. Did you even finish chapter 3?
+  - Name ONE thing wrong with it. Go on. I'll wait.
+  - You clearly skipped the dating side quests.
+  - The art alone is a 9/10, everyone knows that.
+  - Real fans can feel it. You just don't get it.
+  - Her voice actress is in 40 other games. That's called PEDIGREE.
+  - The opening song alone has 30 million views.
+  - Did you even unlock the true ending? You need all 12 affection hearts.
+  - You can't review a romance game if you've never been in love. Oh wait.
+  followUpLines:
+  - also your avatar is ugly
+  - 'and another thing: she''s BEST GIRL.'
+  - not that i care what you think lol
+  - ok i'm done. (i'm not done.)
+  - she would never say that about you btw. she'd be nicer.
+  - also i reported your avatar
+  - brb, rewatching her best scenes
+  rematchLines:
+  - Still here? Good. Round two.
+  - You're not getting the last word on this one.
+  - I've had three energy drinks. Let's go again.
+  - Changed my profile pic to her. Now I'm stronger.
+  - She believes in me. Round two.
+  rageQuitLine: whatever. this site is dead anyway. *logs off*
+  victoryLine: ratio. imagine losing an argument about {game}.

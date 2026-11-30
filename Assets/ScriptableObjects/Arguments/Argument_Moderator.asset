@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e762a6c9b013afd4f90092dc8d4bb16b, type: 3}
+  m_Name: Argument_Moderator
+  m_EditorClassIdentifier: Assembly-CSharp::CertifiedHater.ArgumentScenario
+  opponentName: Mod_Kenji
+  avatarColor: {r: 1, g: 0.62352943, b: 0.36078432, a: 1}
+  weakTo: 0
+  resists: 1
+  openingLine: As a long-time member (not acting as moderator right now) I find your review of {game} deeply unfunny.
+  insultLines:
+  - Careful. I have the ban button and very little patience, you clown.
+  - Your post history is a warning label.
+  - I am this close to locking your account, you troll.
+  - Sarcasm has been noted in your file.
+  - Your account is held together with warnings.
+  - I've banned better posters for less, you joker.
+  - Your sarcasm is going in the permanent record.
+  copeLines:
+  - i... am going to step away from the keyboard.
+  - this is not how my shift was supposed to go.
+  - ok. ok. no need to get loud. i'm just a volunteer.
+  - please stop calling me a power-tripping hall monitor.
+  - i'm going to need a supervisor. i AM the supervisor.
+  - no need for that tone. i'm a person too. a tired one.
+  - my coffee went cold during this thread
+  smugLines:
+  - Everyone here knows I'm right, I literally run this place.
+  - Reported. Just kidding. Unless...?
+  - Keep typing. Please. Give me a reason.
+  - Cute joke. I've seen funnier error messages.
+  - Funny. Logged.
+  - Wit detected. Wit ignored.
+  - 'That joke violates Rule 3: be funny.'
+  pushLines:
+  - 'Rule 14: reviews must be constructive. Yours is a crime scene.'
+  - I'm not mad, I'm documenting.
+  - I've been moderating since 2008. I've seen better trolls than you.
+  - Your review has 40 reports. 39 of them are mine.
+  - Do you want to keep your posting rights? Think carefully.
+  - 'Rule 7: no hating on games with an active community event.'
+  - I've moderated wars bigger than you.
+  - Your review was flagged by the automod. I programmed the automod.
+  - I have 12,000 posts. You have a bad attitude.
+  followUpLines:
+  - (this message has been logged)
+  - Also, please use the correct subforum.
+  - That's a warning. Unofficially.
+  - '*adjusts mod badge*'
+  - (edited by moderator)
+  - This thread is being watched.
+  - Pinned. For evidence.
+  rematchLines:
+  - Thread reopened. By me. For this.
+  - I unlocked the thread just to continue this.
+  - Shift's not over. Round two.
+  - Moderation queue is empty. I'm all yours.
+  - Coffee refilled. Round two.
+  rageQuitLine: I need a vacation from this forum. Thread locked by me, for me.
+  victoryLine: Thread locked. You're welcome.

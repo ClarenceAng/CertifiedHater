@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e762a6c9b013afd4f90092dc8d4bb16b, type: 3}
+  m_Name: Argument_LoreMaster
+  m_EditorClassIdentifier: Assembly-CSharp::CertifiedHater.ArgumentScenario
+  opponentName: Professor_Lore
+  avatarColor: {r: 0.41960785, g: 0.8784314, b: 0.6901961, a: 1}
+  weakTo: 1
+  resists: 2
+  openingLine: Actually, if you had read the 600-page lore bible you'd understand why {game} is a masterpiece.
+  insultLines:
+  - Your review shows a fundamental misunderstanding of the narrative framework, you absolute dunce.
+  - I wrote a 40-paragraph rebuttal. Skim it, if you can read.
+  - Clearly you skipped all 94 cutscenes. Typical.
+  - I have a footnote for every word you write. Try me.
+  - Your reading comprehension is a tutorial level, and you failed it.
+  - I've seen more depth in a puddle than in your review.
+  - I'd debate you, but you haven't done the required reading.
+  copeLines:
+  - i... i need to consult the wiki.
+  - that is not a serious argument. it's just... rude.
+  - my thesis is in shambles.
+  - mockery is not a counterargument! ...is it?
+  - please stop laughing at my footnotes.
+  - the memes are... technically not a rebuttal... but they hurt.
+  - the wiki can't help me with jokes.
+  smugLines:
+  - As I stated in paragraphs 12 through 31, you are wrong.
+  - The community wiki literally disagrees with you.
+  - Citation needed. Oh wait, I have all the citations.
+  - You brought facts to a lore fight. Adorable.
+  - Facts? I have more facts. Bigger facts.
+  - Your evidence has been noted and footnoted into irrelevance.
+  - I have a spreadsheet of the timeline. Do you?
+  pushLines:
+  - The timeline clearly places the betrayal arc BEFORE the tutorial. Read the codex.
+  - Have you considered the symbolism of the third moon?
+  - Every 'plot hole' you listed is explained in a collectible letter.
+  - The director said in a 2019 interview that it's a metaphor.
+  - 'I''ve prepared a 12-slide presentation. Slide 1:'
+  - The hero's sword is named after a minor deity mentioned once in a loading screen. Think about it.
+  - Chapter 9's ending only makes sense if you read the in-game cookbook.
+  - The villain is sympathetic once you read the 200-page prequel novel.
+  - The fishing minigame foreshadows the final betrayal. It's all connected.
+  followUpLines:
+  - (see appendix B)
+  - 'Correction to my previous post: you''re even MORE wrong.'
+  - I've updated the wiki to reflect this conversation.
+  - Footnote 47 also applies here.
+  - (sources attached)
+  - Also, you misspelled the protagonist's seventh name.
+  - 'Edit: added a diagram.'
+  rematchLines:
+  - I've drafted a second rebuttal. It has chapters.
+  - Peer review is not over. Round two.
+  - The discussion continues. I've cleared my schedule.
+  - I've consulted the expanded universe. Round two.
+  - I have new citations. You should be nervous.
+  rageQuitLine: I am logging off to write a 9,000 word essay about this interaction.
+  victoryLine: Q.E.D. Your review has been academically demolished.

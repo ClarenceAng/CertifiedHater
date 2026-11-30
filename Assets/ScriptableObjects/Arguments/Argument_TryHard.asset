@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e762a6c9b013afd4f90092dc8d4bb16b, type: 3}
+  m_Name: Argument_TryHard
+  m_EditorClassIdentifier: Assembly-CSharp::CertifiedHater.ArgumentScenario
+  opponentName: xX_Sasuke_Fan_Xx
+  avatarColor: {r: 1, g: 0.47843137, b: 0.47843137, a: 1}
+  weakTo: 0
+  resists: 1
+  openingLine: bro gave {game} a bad score because he's bad at it LMAO
+  insultLines:
+  - skill issue + you're hardstuck bronze.
+  - my little brother plays better than you and he's 6.
+  - you probably play on easy mode with the subtitles on.
+  - jokes don't work on me. say something real.
+  - your reaction time is measured in business days.
+  - you play with a steering wheel, don't you.
+  - funny guy huh? funny guys don't climb the ladder.
+  copeLines:
+  - ok whatever i was lagging.
+  - my controller was unplugged that whole time.
+  - you got lucky this time.
+  - chill bro... no need to go that hard...
+  - ok that one hurt a bit
+  - my mic was muted, that doesn't count
+  - bro chill i just woke up
+  smugLines:
+  - get good kid.
+  - the leaderboard doesn't lie and you're not on it.
+  - rent free. i live rent free in your head.
+  - lol you think you're funny? cringe.
+  - haha sarcasm, the language of the hardstuck
+  - jokes won't fix your K/D.
+  - ratio + you're not even funny
+  pushLines:
+  - 1v1 me in {game} right now. Ranked.
+  - I have 4,000 hours. What do you have? Opinions?
+  - Frame data says you're wrong.
+  - You only hate it because you can't parry.
+  - Post your rank. Oh wait, you're scared.
+  - You don't even know what a frame trap is.
+  - The game isn't hard, you're slow.
+  - Watch my clip. 47 hits, no damage.
+  - Pros grind this at 3am. Where were you at 3am? Asleep. Weak.
+  followUpLines:
+  - lmaooo
+  - ez
+  - also my K/D is 3.2 btw
+  - cry about it
+  - skill diff
+  - ff at 15
+  - dm me ur rank
+  rematchLines:
+  - Rematch. Best of three.
+  - Warmed up now. Round two, noob.
+  - That was practice. Now it's ranked.
+  - New patch dropped. Round two.
+  - Changed my sensitivity. Now you're done.
+  rageQuitLine: i'm not mad. i'm just going to go practice for 12 hours. unrelated.
+  victoryLine: gg ez. uninstall.
