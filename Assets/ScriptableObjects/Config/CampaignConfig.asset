@@ -1,0 +1,199 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebf915972e355a14caa0921a60802fc7, type: 3}
+  m_Name: CampaignConfig
+  m_EditorClassIdentifier: Assembly-CSharp::CertifiedHater.CampaignConfig
+  realSecondsPerDay: 600
+  startHour: 8
+  endHour: 24
+  reviewsPerDay: 5
+  days:
+  - dayName: Monday
+    tagline: A fresh week. A fresh list of games that need to be destroyed.
+    bonus: 0
+    games:
+    - {fileID: 11400000, guid: 04d2d759e9fecdf499b6fe4ad570d5e6, type: 2}
+    - {fileID: 11400000, guid: 7ef4ad20da49cf447ad87e3e8c8f4a1c, type: 2}
+    - {fileID: 11400000, guid: e5fd3a6b2554c2142aa1f9db8689fcb0, type: 2}
+    - {fileID: 11400000, guid: 18d7b8d2828f5ee43b68404c340f24a7, type: 2}
+    - {fileID: 11400000, guid: 1f647680018da004aaec8761700c4053, type: 2}
+    distractionInterval: {x: 30, y: 48}
+    lateDayIntervalMultiplier: 0.8
+    maxConcurrentTasks: 2
+    allowDuplicateTasks: 0
+    deadlineMultiplier: 1
+    floorSpawnChance: 0
+    momYellsOnAnyIgnored: 0
+    momLines: []
+    progressMultiplier: 1
+    forumNotificationInterval: {x: 20, y: 32}
+    argumentChance: 0.2
+    argumentWinMultiplier: 1
+    opponentPressureMultiplier: 1
+    replyTimeoutMultiplier: 1
+    fixedReputation: -1
+    initialClutter: 0
+    trashPerEvent: 1
+    trashEventWeight: 1
+    mealMess: 0
+    trashMultiplier: 1
+  - dayName: Tuesday
+    tagline: The forums remember yesterday. They are waiting for you.
+    bonus: 0
+    games:
+    - {fileID: 11400000, guid: 9118936144213114d9b729e22e0976e7, type: 2}
+    - {fileID: 11400000, guid: 7bb010ca2a3a6514ba74fb9c0599653f, type: 2}
+    - {fileID: 11400000, guid: edfd51fe323876845bd60175cb9ba9bb, type: 2}
+    - {fileID: 11400000, guid: d5c562d2aa027384597dd35ea4396774, type: 2}
+    - {fileID: 11400000, guid: 8b2083c89ba67004ead06ce7accf9cd7, type: 2}
+    distractionInterval: {x: 21, y: 34}
+    lateDayIntervalMultiplier: 0.75
+    maxConcurrentTasks: 2
+    allowDuplicateTasks: 0
+    deadlineMultiplier: 1
+    floorSpawnChance: 0.05
+    momYellsOnAnyIgnored: 0
+    momLines: []
+    progressMultiplier: 1.25
+    forumNotificationInterval: {x: 18, y: 29}
+    argumentChance: 0.22
+    argumentWinMultiplier: 1.05
+    opponentPressureMultiplier: 1.05
+    replyTimeoutMultiplier: 0.9
+    fixedReputation: -1
+    initialClutter: 2
+    trashPerEvent: 1
+    trashEventWeight: 1.3
+    mealMess: 1
+    trashMultiplier: 1
+  - dayName: Wednesday
+    tagline: Hump day. The trash is piling up and so is the hate.
+    bonus: 0
+    games:
+    - {fileID: 11400000, guid: 6d7839348c21bd140bc65a70c2a66b6d, type: 2}
+    - {fileID: 11400000, guid: 121b7756e8d2a364387f2882ef5d262a, type: 2}
+    - {fileID: 11400000, guid: 87f4d32eb89188b4f9b21538634afece, type: 2}
+    - {fileID: 11400000, guid: abaaa2e40990d014a82185b1007089cd, type: 2}
+    - {fileID: 11400000, guid: 9b6e60aeae7f94d49b43db9454d1e2dd, type: 2}
+    distractionInterval: {x: 15, y: 24}
+    lateDayIntervalMultiplier: 0.7
+    maxConcurrentTasks: 3
+    allowDuplicateTasks: 0
+    deadlineMultiplier: 0.95
+    floorSpawnChance: 0.12
+    momYellsOnAnyIgnored: 0
+    momLines: []
+    progressMultiplier: 1.55
+    forumNotificationInterval: {x: 16, y: 26}
+    argumentChance: 0.25
+    argumentWinMultiplier: 1.1
+    opponentPressureMultiplier: 1.1
+    replyTimeoutMultiplier: 0.8
+    fixedReputation: -1
+    initialClutter: 4
+    trashPerEvent: 2
+    trashEventWeight: 1.7
+    mealMess: 1
+    trashMultiplier: 0.75
+  - dayName: Thursday
+    tagline: Studios have started blocking your IP. Use the other IP.
+    bonus: 0
+    games:
+    - {fileID: 11400000, guid: 3be0ad0c7f92b5841863eaf93d561f3b, type: 2}
+    - {fileID: 11400000, guid: 0fd8ed30d55e9194f89d711d9b2ba822, type: 2}
+    - {fileID: 11400000, guid: 17ce24929bf1de344ad0b4fdd888915d, type: 2}
+    - {fileID: 11400000, guid: 310c5d54fae556b438fa3c877eea9c2f, type: 2}
+    - {fileID: 11400000, guid: 9b9c455651adcd6488093824c749e098, type: 2}
+    distractionInterval: {x: 11, y: 17}
+    lateDayIntervalMultiplier: 0.65
+    maxConcurrentTasks: 3
+    allowDuplicateTasks: 0
+    deadlineMultiplier: 0.9
+    floorSpawnChance: 0.2
+    momYellsOnAnyIgnored: 0
+    momLines: []
+    progressMultiplier: 1.95
+    forumNotificationInterval: {x: 15, y: 24}
+    argumentChance: 0.28
+    argumentWinMultiplier: 1.2
+    opponentPressureMultiplier: 1.15
+    replyTimeoutMultiplier: 0.7
+    fixedReputation: -1
+    initialClutter: 7
+    trashPerEvent: 2
+    trashEventWeight: 2.2
+    mealMess: 2
+    trashMultiplier: 0.75
+  - dayName: Friday
+    tagline: The final day. Make the internet regret everything.
+    bonus: 0
+    games:
+    - {fileID: 11400000, guid: f3c09f70e2a6ed54c93d894f45d66e8f, type: 2}
+    - {fileID: 11400000, guid: 154b4759e35246f43ae32e2657eca9ea, type: 2}
+    - {fileID: 11400000, guid: 6fbd60aceba7fca40a7919a01de14f60, type: 2}
+    - {fileID: 11400000, guid: aff5627508cd310478b75a91ebcae97d, type: 2}
+    - {fileID: 11400000, guid: 3e7d0895503c2d3488fbe3003caca908, type: 2}
+    distractionInterval: {x: 8, y: 13}
+    lateDayIntervalMultiplier: 0.6
+    maxConcurrentTasks: 4
+    allowDuplicateTasks: 0
+    deadlineMultiplier: 0.85
+    floorSpawnChance: 0.3
+    momYellsOnAnyIgnored: 0
+    momLines: []
+    progressMultiplier: 2.4
+    forumNotificationInterval: {x: 14, y: 22}
+    argumentChance: 0.32
+    argumentWinMultiplier: 1.3
+    opponentPressureMultiplier: 1.2
+    replyTimeoutMultiplier: 0.6
+    fixedReputation: -1
+    initialClutter: 11
+    trashPerEvent: 3
+    trashEventWeight: 2.8
+    mealMess: 3
+    trashMultiplier: 0.75
+  - dayName: Saturday
+    tagline: There is no day 6. Every game you destroyed got a "Definitive Edition" overnight, your main account got banned, and Mom is home ALL weekend.
+    bonus: 1
+    games:
+    - {fileID: 11400000, guid: e5fd3a6b2554c2142aa1f9db8689fcb0, type: 2}
+    - {fileID: 11400000, guid: 7bb010ca2a3a6514ba74fb9c0599653f, type: 2}
+    - {fileID: 11400000, guid: 9b6e60aeae7f94d49b43db9454d1e2dd, type: 2}
+    - {fileID: 11400000, guid: 17ce24929bf1de344ad0b4fdd888915d, type: 2}
+    - {fileID: 11400000, guid: 3e7d0895503c2d3488fbe3003caca908, type: 2}
+    distractionInterval: {x: 5, y: 8}
+    lateDayIntervalMultiplier: 0.55
+    maxConcurrentTasks: 6
+    allowDuplicateTasks: 1
+    deadlineMultiplier: 0.8
+    floorSpawnChance: 0.5
+    momYellsOnAnyIgnored: 1
+    momLines:
+    - IT'S SATURDAY AND YOU HAVEN'T LEFT THAT CHAIR?!
+    - I CAN HEAR YOU TYPING. I CAN ALWAYS HEAR YOU TYPING.
+    - WHY IS THERE GARBAGE ON THE FLOOR?! WHO RAISED YOU?! ...DON'T ANSWER THAT.
+    - I MADE YOU A BURGER AND YOU LET IT GO COLD FOR A CARTOON GAME?!
+    - THAT'S YOUR FOURTH COKE! WHERE ARE THEY EVEN COMING FROM?!
+    - I'M CALLING YOUR FATHER. HE'S GOING TO READ YOUR REVIEWS. OUT LOUD.
+    progressMultiplier: 1.8
+    forumNotificationInterval: {x: 12, y: 20}
+    argumentChance: 0.35
+    argumentWinMultiplier: 1.4
+    opponentPressureMultiplier: 1.3
+    replyTimeoutMultiplier: 0.5
+    fixedReputation: 50
+    initialClutter: 18
+    trashPerEvent: 4
+    trashEventWeight: 3.5
+    mealMess: 4
+    trashMultiplier: 0.75
